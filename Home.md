@@ -3,7 +3,7 @@ Welcome to the ticker_data wiki!
 This app is developed almost exclusively in Python3, but leverages some additional code services that require familiarity with other development languages. Details are as follows...
 
 * **Core** code - Python3
-   * I've structured the code in a pure OOP architecture. (I'm a Product Leader & not a Dev/Engineer, so its not Google Eng/Dev quality Python3 OOP code, but it stays true to the OOP paradigm (i.e. Classes, Instances, Class Methods/Attributes, Inheritance etc).
+   * I've structured the code in a pure OOP architecture. (I'm a Product Leader & not a Dev/Engineer, so its not Google Eng/Dev production quality Python3 OOP code, but it stays true to the OOP paradigm (i.e. Classes, Instances, Class Methods/Attributes, Inheritance etc).
 * **Data Science** code - Pandas (API for Python3)
 * **Database injection** code - MongoDB (API for Python3)
    * Although the Python3 MongoDB API is 100% Python, once the connection to the MongoDB database is live the real code being executed is almost exclusively Mongo JSON Document Query Language. (which is not Python3 at all).
