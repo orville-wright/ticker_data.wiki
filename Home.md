@@ -2,11 +2,11 @@ Welcome to the ticker_data wiki!
 
 This app is developed almost exclusively in Python3, but leverages some additional code services that require familiarity with other development languages. Details are as follows...
 
-* Core code - Python3
-* Data Science code - Pandas (API for Python3)
-* Database injection code - MongoDB (API for Python3)
+* **Core** code - Python3
+* **Data Science** code - Pandas (API for Python3)
+* **Database injection** code - MongoDB (API for Python3)
    * Although the Python3 MongoDB API is 100% Python, once the connection to the MongoDB database is live the real code being executed is almost exclusively Mongo JSON Document Query Language. (which is not Python3 at all).
-* Fast HTML data scraping - BeautifulSoup (bs4) for Python3
+* **Fast HTML data scraping** - BeautifulSoup (bs4) for Python3
    * Although HTML isn't a coding language (as per Python3), working with **bs4** requires significant familiarly with HTML, HTML Doc Structure/tree/tag/objects/attributes etc.
 
 
