@@ -12,8 +12,8 @@ This app is developed almost exclusively in Python3, but leverages some addition
    * Although HTML isn't a coding language (as per Python3), working with **bs4** requires significant familiarly with HTML, HTML Doc Structure/tree/tag/objects/attributes etc. - There's just no getting around this (which is why I hate HTML doc scraping...but sometimes you cant avoid it and it's just the only way to get to the raw data that you desire).
 * **ML and AI** capabilities is via Scikit-learn (sklearn) Python API.
    * The sklearn code leverages a data corpora in support of **countvectorizer stopwords** logic from the Natural Language Toolkit (https://www.nltk.org). The **stopwords.words("english")** corpus is a normal ML supporting data entity in ML code/logic). The English Stopwords corpus data set **MUST** be loaded onto your file system. The Python3 interpreter functions for sklearn that leverage the nltk stopwords corpora must be able to find/access/read that corpus dataset during the Python3 interpreter's code pre-processing phase. Otherwise Python3 will complain and error-out before any real code executes. (see Dataset #70 here: http://www.nltk.org/nltk_data/). That code looks like this...<br>
-`from nltk.corpus import stopwords'
-'sw = stopwords.words("english")'
+`from nltk.corpus import stopwords'<br>
+'sw = stopwords.words("english")'<br>
    * Since the ML/AI code is new & in heavy dev, you can comment it out if you cant figure out the nltk.corpus data-set download/install procedure. (see here: https://www.nltk.org/data.html).
 
 
