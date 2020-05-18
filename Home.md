@@ -19,7 +19,8 @@ Please note: As described, I am **NOT**a hard-core Dev/Eng Ninja. I am a Product
 `from nltk.corpus import stopwords'<br>
 'sw = stopwords.words("english")'<br>
    * Since the ML/AI code is new & in heavy dev, you can comment it out if you cant figure out the nltk.corpus data-set download/install procedure. (see here: https://www.nltk.org/data.html).
-
+* Realtime exchange data feeds - Leverages the V2 Alpaca API.
+   * Alpaca is a great API-1st stock Market data service (FINRA registered) designed specifically to handle heavy volume financial markets time series data, trading portfolios & algorithmic trade execution. It supports multiple language API's, of which I'm implementing the Python3 API. You can't get everything from Alpaca and it's also **very difficult **to get access to **FREE** access to live streaming, realtime stock ticker data. Alpaca is a good compromise. In order for the Alpaca code to work, you'll need to register an account with Alpaca (which may be difficult for non-USA citizens). My Alpaca API account key was (accidentally) embedded in some of the testing code. I'll be removing that , and destroying/resetting that key.
 
 Regards,
 ~Orville
