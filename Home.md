@@ -4,7 +4,8 @@ This app is developed almost exclusively in Python3, but leverages some addition
 
 * **Core** code - Python3
    * I've structured the code in a pure OOP architecture. (I'm a Product Leader & not a Dev/Engineer, so its not Google Eng/Dev production quality Python3 OOP code, but it stays true to the OOP paradigm (i.e. Classes, Instances, Class Methods/Attributes, Inheritance etc).
-* **Data Science** code - Pandas (API for Python3)
+* **Data Science** code - Pandas and NumPy (API for Python3)
+   * The basic Pandas DataFrame API code is pretty simple Python code, but selecting & manipulating data within DataFrames is all Pandas and NumPy native code and will/does-not look like Python3 code to anyone who doesn't know Pandas & NumPy.
 * **Database injection** code - MongoDB (API for Python3)
    * Although the Python3 MongoDB API is 100% Python, once the connection to the MongoDB database is live the real code being executed is almost exclusively Mongo JSON Document Query Language. (which is not Python3 at all).
 * **Fast HTML data scraping** - BeautifulSoup (bs4) for Python3
