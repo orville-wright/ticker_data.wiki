@@ -10,9 +10,9 @@ This app is developed almost exclusively in Python3, but leverages some addition
    * Although the Python3 MongoDB API is 100% Python, once the connection to the MongoDB database is live the real code being executed is almost exclusively Mongo JSON Document Query Language. (which is not Python3 at all).
 * **Fast HTML data scraping** - BeautifulSoup (bs4) for Python3
    * Although HTML isn't a coding language (as per Python3), working with **bs4** requires significant familiarly with HTML, HTML Doc Structure/tree/tag/objects/attributes etc. - There's just no getting around this (which is why I hate HTML doc scraping...but sometimes you cant avoid it and it's just the only way to get to the raw data that you desire).
-* ML and AI coded capabilities is via Scikit-learn (sklearn) Python API.
-   * Additionally, sklearn leverages a data corpora for stopwords logic from the Natural Language Toolkit. This **stopwords.words("english")** corpus from nltk.corpus (which is a natural corpus to leverage in ML code/logic). That English corpus data set **MUST** be loaded into your file system and sklearn needs to be able to find/access/read it. Otherwise it will complain.
-   * Since the ML/AI code is new, you can comment it out if you cant figure out the nltk.corpus data-set download/install procedure. (see here: https://www.nltk.org/data.html).
+* **ML and AI** capabilities is via Scikit-learn (sklearn) Python API.
+   * The sklearn code leverages a data corpora for countvectorizer **stopwords** logic from the Natural Language Toolkit (https://www.nltk.org). The **stopwords.words("english")** corpus is a natural ML supportive object to leverage in ML code/logic). The English Stopwords corpus data set **MUST** be loaded onto your file system and sklearn needs to be able to find/access/read it. Otherwise it will complain. (see Dataset #70 here: http://www.nltk.org/nltk_data/).
+   * Since the ML/AI code is new & in heavy dev, you can comment it out if you cant figure out the nltk.corpus data-set download/install procedure. (see here: https://www.nltk.org/data.html).
 
 
 Regards,
