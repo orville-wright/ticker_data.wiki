@@ -5,7 +5,9 @@ This app is developed almost exclusively in Python3, but leverages some addition
 * Core code - Python3
 * Data Science code - Pandas (API for Python3)
 * Database injection code - MongoDB (API for Python3)
+   * Although the Python3 MongoDB API is 100% Python, once the connection to the MongoDB database is live the real code being executed is almost exclusively Mongo JSON Document Query Language. (which is not Python3 at all).
 * Fast HTML data scraping - BeautifulSoup (bs4) for Python3
-   * (working with bs4 requires heavy HTML DOC/DOM/Structure familiarlty)
+   * Although HTML isn't a coding language (as per Python3), working with **bs4** requires significant familiarly with HTML, HTML Doc Structure/tree/tag/objects/attributes etc.
+
 
 Dependencies
