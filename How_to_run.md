@@ -3,12 +3,11 @@
 usage: aop.py [-h] [-c] [-d] [-n NEWSYMBOL] [-q QSYMBOL] [-s] [-t] [-u] [-v] [-x]<br>
 <br>
 
-Name: Entropy apperture engine<br>
 <br>
 
-optional arguments:<br>
+**optional arguments**:<br>
 *  -h, --help            show this help message and exit
-*  -c, --cycle           Ephemerial top 10 every 10 secs for 60 secs
+*  -c, --cycle           Ephemeral top 10 every 10 secs for 60 secs
 *  -d, --deep            Deep converged multi data list
 *  -n NEWSYMBOL, --newsai NEWSYMBOL      News sentiment Ai
 *  -q QSYMBOL, --quote QSYMBOL           Get ticker price action quote
