@@ -1,4 +1,4 @@
-Welcome to the ticker_data wiki!
+# Welcome to the ticker_data wiki!
 
 This app is developed almost exclusively in Python3, but leverages some additional code services that require familiarity with other development languages. Below is a discussion of the details surround the code and some key info on dependencies...<br>
 <br>
