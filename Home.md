@@ -6,6 +6,6 @@ This app is developed almost exclusively in Python3, but leverages some addition
 * Data Science code - Pandas (API for Python3)
 * Database injection code - MongoDB (API for Python3)
 * Fast HTML data scraping - BeautifulSoup (bs4) for Python3
-- (working with bs4 requires heavy HTML DOC/DOM/Structure familiarlty)
+   * (working with bs4 requires heavy HTML DOC/DOM/Structure familiarlty)
 
 Dependencies
