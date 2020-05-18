@@ -5,7 +5,10 @@ This app is developed almost exclusively in Python3, but leverages some addition
 Please note: As described, I am **NOT**a hard-core Dev/Eng Ninja. I am a Product Strategy leader who knows how to code. Please don't critique my code design, architecture or quality based on the **former**. - Much appreciated in advance.
 <br>
 <br>
+This is a Python3 app. It runs from the shell (I develop in both Linux & Windows 10, so it runs in both envs).
 [How to run the code...](How_to_run)
+<br>
+<br>
 
 * **Core** code - Python3
    * I've structured the code in a pure OOP architecture. (I'm a Product Leader & not a Dev/Engineer, so its not Google Eng/Dev production quality Python3 OOP code, but it stays true to the OOP paradigm (i.e. Classes, Instances, Class Methods/Attributes, Inheritance etc).
