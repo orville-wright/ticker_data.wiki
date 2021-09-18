@@ -5,6 +5,7 @@ Some screen shot examples are...<br>
 <br>
 Top % Gainers & top $ loosers for (Large & Medium cap companies).<br>
 <br>
+![Top % gainers & looser's from finance.yahoo.com ](https://github.com/orville-wright/tickerdata_blobs/blob/main/top_gainers_1.png)
 <br>
 <br>
 Unusually High volume (Up and Down).<br>
