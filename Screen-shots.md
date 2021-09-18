@@ -10,12 +10,12 @@ Top % Gainers & top $ loosers for (Large & Medium cap companies).<br>
 <br>
 Unusually High volume (Up and Down).<br>
 <br>
-https://github.com/orville-wright/tickerdata_blobs/blob/main/unusually_high_volume_1.png
+![Unusually high volume Up & Down from nasdaq.com ](https://github.com/orville-wright/tickerdata_blobs/blob/main/unusually_high_volume_1.png)
 <br>
 <br>
 Basic summary of insights.<br>
 <br>
-https://github.com/orville-wright/tickerdata_blobs/blob/main/summary_1.png
+![Basic summary of insights inferred from all the data collected](https://github.com/orville-wright/tickerdata_blobs/blob/main/summary_1.png)
 <br>
 <br>
 End!
