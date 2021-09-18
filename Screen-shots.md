@@ -18,4 +18,15 @@ Basic summary of insights.<br>
 ![Basic summary of insights inferred from all the data collected](https://github.com/orville-wright/tickerdata_blobs/blob/main/summary_1.png)
 <br>
 <br>
+Different type of live quotes.<br>
+<br>
+<br>
+<br>
+A live quote from Nasdaq.com.<br>
+<br>
+<br>
+2 different types of quote from bigcharts.marketwatch.com (a website now owned by Nasdaq.<br>
+<br>
+<br>
+<br>
 End!
