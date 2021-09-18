@@ -21,12 +21,14 @@ Basic summary of insights.<br>
 Different type of live quotes.<br>
 <br>
 <br>
-<br>
 A live quote from Nasdaq.com.<br>
+<br>
+![Nasdaq.com live quote (data is about about 5 mins delayed)](https://github.com/orville-wright/tickerdata_blobs/blob/main/nasdaq_quote_1.png)
 <br>
 <br>
 2 different types of quote from bigcharts.marketwatch.com (a website now owned by Nasdaq.<br>
 <br>
+![bigcharts.marketwatch.com quote (data is about 15 mins delayed)](https://github.com/orville-wright/tickerdata_blobs/blob/main/bigcharts_quotes_1.png)
 <br>
 <br>
 End!
