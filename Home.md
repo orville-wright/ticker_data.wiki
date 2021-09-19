@@ -1,6 +1,6 @@
 # Welcome to the ticker_data wiki!
 
-This app is developed almost exclusively in Python3, but leverages some additional code services that require familiarity with other development languages. Below is a discussion of the details surrounding the code and some key info on dependencies...<br>
+The core of this app is developed mostly in Python3, but leverages some additional code services that require familiarity with other development languages. Below is a discussion of the details surrounding the code and some key info on dependencies...<br>
 <br>
 Please note: As described, I am **NOT**a hard-core Dev/Eng Ninja. I am a Product Strategy leader who knows how to code. Please don't critique my code design, architecture or quality based on the **former**. - Much appreciated in advance.
 <br>
