@@ -7,7 +7,7 @@ Please note: As described, I am **NOT**a hard-core Dev/Eng Ninja. I am a Product
 <br>
 This is a Python3 app. It runs from the shell (I develop in both Linux & Windows 10, so it runs well in both envs, but I prefer and do most testing in Linux). - [How to run the code...](How_to_run) <br>
 <br>
-Looking for screenshots? Here some of the code running - LINUX cmd-line output...[here](Screen-shots) <br>
+Looking for screenshots? Here's some examples of the code running on LINUX cmd-line...[here](Screen-shots) <br>
 <br>
 
 * **Core** code - Python3
