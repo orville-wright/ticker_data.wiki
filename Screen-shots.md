@@ -23,7 +23,7 @@ Hottest stocks with the Bullish/Bearish status.<br>
 ![Summary of hottest stocks with Bullish/Bearish/Neutral status across all 4 timeframes](https://github.com/orville-wright/tickerdata_blobs/blob/main/hottest_stocks_bullish_status.png)
 <br>
 <br>
-Different type of live quotes.<br>
+Different types of quotes that are available (from different data sources).<br>
 <br>
 <br>
 A live quote from Nasdaq.com.<br>
