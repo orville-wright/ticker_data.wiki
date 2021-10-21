@@ -18,6 +18,11 @@ Basic summary of insights.<br>
 ![Basic summary of insights inferred from all the data collected](https://github.com/orville-wright/tickerdata_blobs/blob/main/summary_1.png)
 <br>
 <br>
+Hottest stocks with the Bullish/Bearish status.<br>
+<br>
+![Summary of hottest stocks with Bullish/Bearish/Neutral status across all 4 timeframes](https://github.com/orville-wright/tickerdata_blobs/blob/main/hottest_stocks_bullish_status.png)
+<br>
+<br>
 Different type of live quotes.<br>
 <br>
 <br>
